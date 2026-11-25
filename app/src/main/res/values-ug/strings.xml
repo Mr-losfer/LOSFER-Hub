@@ -1881,6 +1881,8 @@
   <string name="assistant_page_local_tools_phone_use_desc">AI غا ئېكراننى ئوقۇپ، بۇ تېلېفوندىكى باشقا ئەپلەرنى باشقۇرۇشىغا يول قويىدۇ</string>
   <string name="assistant_page_local_tools_phone_use_service_off">قوشۇمچە ئىمكانىيەت مۇلازىمىتى تاقاق. تەڭشەكنى ئېچىش ئۈچۈن بۇ كۇنۇپكىنى تاقاپ، قايتا ئېچىڭ. سىستېما بۇ تاللاشنى كۈلرەڭ قىلىپ قويسا، ئالدى بىلەن ئەپ ئۇچۇرىدا چەكلەنگەن تەڭشەكلەرگە رۇخسەت بېرىڭ.</string>
   <string name="assistant_page_local_tools_phone_use_enable_service">قوشۇمچە ئىمكانىيەت تەڭشىكىدە «LOSFER Hub Phone Use» نى ئېچىڭ</string>
+  <string name="assistant_page_local_tools_phone_use_service_stopped">قوشۇمچە ئىمكانىيەت مۇلازىمىتىنى سىستېما توختىتىۋەتتى، ئەمما سىستېما تەڭشىكىدە يەنىلا ئېچىلغان دەپ كۆرسىتىلىۋاتىدۇ (بەزى تېلېفونلار ئەپنى يېقىنقى ۋەزىپىلەردىن سىيرىۋەتكەندىن كېيىن مۇشۇنداق قىلىدۇ). تەڭشەككە كىرىش ئۈچۈن بۇ ئالماشتۇرغۇچنى تاقاپ، قايتا ئېچىڭ، ئاندىن ئۇ يەردە «LOSFER Hub Phone Use» نى تاقاپ، قايتا ئېچىڭ. يېقىنقى ۋەزىپىلەردە LOSFER Hub نى قۇلۇپلاپ، ئاپتوماتىك قوزغىتىشقا رۇخسەت قىلسىڭىز، بۇ ھالەت قايتا يۈز بەرمەيدۇ.</string>
+  <string name="assistant_page_local_tools_phone_use_restart_service">قوشۇمچە ئىمكانىيەت تەڭشىكىدە «LOSFER Hub Phone Use» نى تاقاپ، قايتا ئېچىڭ</string>
   <string name="assistant_page_local_tools_phone_use_floating_window_required">ئالدى بىلەن ئارقا كۆرۈنۈش لەۋھىسىنى ئېچىڭ</string>
   <string name="phone_use_accessibility_description">تېلېفون ئىشلىتىش قورالىنى ئاچقاندا، AI ياردەمچىگە ئېكراننى ئوقۇش ۋە سىز ئۈچۈن چېكىش، سىيرىش ۋە تېكىست كىرگۈزۈشنى ئورۇنلاشتۇرۇشقا يول قويىدۇ. ياردەمچى سىز تەلەپ قىلغان ۋەزىپىنى ئىجرا قىلماي تۇرۇپ ھېچقانداق مەشغۇلات قىلىنمايدۇ.</string>
   <string name="setting_display_page_auto_compress_title">سۆھبەت مەزمۇنىنى ئاپتوماتىك يىغىش</string>

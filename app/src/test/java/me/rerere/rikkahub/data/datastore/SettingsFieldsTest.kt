@@ -113,6 +113,10 @@ private fun id(n: Int) = Uuid.parse("00000000-0000-0000-0000-%012d".format(n))
 
 // 每个字段都取了和默认值不同的值
 private val SAMPLE = Settings(
+    appLanguage = "ug",
+    languageOnboardingDone = true,
+    uyghurFontId = UyghurFont.entries.last().id,
+    useUyghurFont = false,
     dynamicColor = false,
     themeId = "custom",
     customThemes = listOf(CustomTheme(id = "theme", name = "Theme")),
@@ -171,6 +175,10 @@ private val SAMPLE = Settings(
 )
 
 private val STORED_KEYS = setOf(
+    "losfer_app_language",
+    "losfer_language_onboarding_done",
+    "losfer_uyghur_font_id",
+    "losfer_use_uyghur_font",
     "dynamic_color",
     "theme_id",
     "custom_themes",

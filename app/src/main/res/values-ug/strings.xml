@@ -674,8 +674,6 @@
   <string name="setting_display_page_custom_font_not_imported">ئىختىيارىي خەت نۇسخا كىرگۈزۈلمىدى. .ttf، .otf ۋە .ttc ھۆججەتلىرىنى قوللايدۇ.</string>
   <string name="setting_display_page_custom_font_remove">ئىختىيارىي خەت نۇسخىنى چىقىرىۋېتىش</string>
   <string name="setting_display_page_custom_font_title">ئىختىيارىي خەت نۇسخا</string>
-  <string name="setting_display_page_enable_auto_scroll_desc">AI مەزمۇن ھاسىل قىلىۋاتقاندا ئاپتوماتىك ئاستىغا تېيىلدۇرىدۇ</string>
-  <string name="setting_display_page_enable_auto_scroll_title">ئاپتوماتىك تېيىلدۇرۇش</string>
   <string name="setting_display_page_enable_blur_effect_desc">سۆھبەت كىرگۈزۈش بالدىقىدا بورۇتلاش ئۈنۈمىنى ئېچىش</string>
   <string name="setting_display_page_enable_blur_effect_title">بورۇتلاش ئۈنۈمىنى ئېچىش</string>
   <string name="setting_display_page_enable_latex_rendering_desc">LaTeX ئىپادىسى بىلەن ماتېماتىكىلىق ئىپادىلەر ۋە فورمۇلالارنى كۆرسىتىش</string>
@@ -1984,8 +1982,13 @@
   <string name="quick_start_page_deepseek_api_desc">تور بېتىدىكى ھېساباتىڭىز بىلەن API ئايرىم ھېسابلىنىدۇ: DeepSeek سۇپىسىدا API ئاچقۇچ قۇرۇپ ھېساباتنى تولۇقلاڭ، ئۇنى ئىچكى قۇرۇلغان DeepSeek تەمىنلىگۈچىسىگە كىرگۈزۈپ مودېل قوشۇڭ، ئاندىن ئومۇمىي بەتتە سۈكۈتتىكى مودېل قىلىپ تەڭشەڭ.</string>
   <string name="quick_start_page_deepseek_get_key">API ئاچقۇچ ئېلىش</string>
   <string name="quick_start_page_deepseek_configure">DeepSeek نى تەڭشەش</string>
-  <string name="quick_start_card_title">تېخى ئىشلەتكىلى بولىدىغان مودېل يوق</string>
-  <string name="quick_start_card_desc">LOSFER Hub نىڭ سۆھبەتلىشىشى ئۈچۈن مودېل تەمىنلىگۈچى كېرەك. تېز باشلاش بويىچە تەمىنلىگۈچى ۋە سۈكۈتتىكى مودېلنى تەڭشەڭ، ياكى DeepSeek تىن سۆھبەت خاتىرىسىنى يۆتكەڭ.</string>
   <string name="setting_page_quick_start">تېز باشلاش</string>
   <string name="setting_page_quick_start_desc">تەمىنلىگۈچى ۋە مودېللارنى قەدەممۇ-قەدەم تەڭشەڭ، ياكى DeepSeek تىن يۆتكەڭ</string>
+  <string name="setting_page_preferences_notification_battery_optimization">باتارېيە ئەلالاشتۇرۇشنى ئىگىلىۋەتمەسلىك</string>
+  <string name="setting_page_preferences_notification_battery_optimization_on">رۇخسەت قىلىندى. ئارقا ئەھۋالدىكى ھاسىل قىلىش ئىشىنىڭ سىستېما تەرىپىدىن توختىتىلىشى ئازىيىدۇ</string>
+  <string name="setting_page_preferences_notification_battery_optimization_off">رۇخسەت قىلىنمىدى. باتارېيە تېجەش ئۈچۈن سىستېما ئارقا ئەھۋالدىكى ھاسىل قىلىشنى توختىتىشى مۇمكىن</string>
+  <string name="setting_display_page_chat_scroll_mode_title">ئەۋەتكەندىن كېيىن</string>
+  <string name="setting_display_page_chat_scroll_mode_desc">خەتىڭىزنى ئۈستىدە تۇرغۇزۇڭ، ياكى جاۋاب بىلەن بىرگە دومىلاڭ</string>
+  <string name="setting_display_page_chat_scroll_mode_pin">خېتىمنى ئۈستىگە ئېلىش</string>
+  <string name="setting_display_page_chat_scroll_mode_follow">جاۋابقا ئەگىشىش</string>
 </resources>

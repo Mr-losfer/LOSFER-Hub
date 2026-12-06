@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="oauth_notification_channel_name">OAuth سالاھىيەت دەلىللەش</string>
+  <string name="oauth_notification_title">OAuth سالاھىيەت دەلىللەش داۋاملىشىۋاتىدۇ</string>
+  <string name="oauth_notification_text">توركۆرگۈچنىڭ سالاھىيەت دەلىللەش قايتۇرۇشىنى ساقلاۋاتىدۇ…</string>
+  <string name="oauth_callback_success_title">سالاھىيەت دەلىللەش تاماملاندى</string>
+  <string name="oauth_callback_success_message">ھېسابات مۇۋەپپەقىيەتلىك ئۇلاندى.</string>
+  <string name="oauth_callback_success_hint">بۇ بەتنى تاقاپ LOSFER Hub غا قايتالايسىز.</string>
+  <string name="oauth_callback_error_title">سالاھىيەت دەلىللەش مەغلۇپ بولدى</string>
+  <string name="oauth_callback_error_message">سالاھىيەت دەلىللەش مۇلازىمىتى بۇ تەلەپنى تەستىقلىمىدى.</string>
+  <string name="oauth_callback_error_hint">بۇ بەتنى تاقاپ LOSFER Hub دىن قايتا سىناڭ.</string>
+  <string name="oauth_callback_invalid_title">ئىناۋەتسىز سالاھىيەت دەلىللەش قايتۇرۇشى</string>
+  <string name="oauth_callback_invalid_message">سالاھىيەت دەلىللەش قايتۇرۇشىدا ئۇچۇر كەم ياكى ۋاقتى ئۆتۈپ كەتكەن.</string>
+  <string name="oauth_callback_invalid_hint">LOSFER Hub غا قايتىپ سالاھىيەت دەلىللەشنى قايتا باشلاڭ.</string>
+  <string name="oauth_callback_handled_title">سالاھىيەت دەلىللەش بىر تەرەپ قىلىنغان</string>
+  <string name="oauth_callback_handled_message">بۇ سالاھىيەت دەلىللەش قايتۇرۇشى ئاللىقاچان بىر تەرەپ قىلىنغان.</string>
+  <string name="oauth_callback_handled_hint">بۇ بەتنى خاتىرجەم تاقاپ LOSFER Hub غا قايتالايسىز.</string>
+</resources>

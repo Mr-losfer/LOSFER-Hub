@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="bing_desc">Bing ئىزدەش تور ئۆرمەلگۈچىگە ئاساسلىنىدۇ، مۇقىمسىز بولۇشى مۇمكىن، تەۋسىيە قىلىنمايدۇ.</string>
+  <string name="click_to_get_api_key">API ئاچقۇچىنى ئېلىش ئۈچۈن چېكىڭ</string>
+  <string name="searxng_desc_1">settings.yml دە json فورماتىنى قوللاشنى ئېچىش كېرەك:</string>
+  <string name="searxng_desc_2">search:\n  formats:\n    - html\n    - json</string>
+  <string name="custom_js_desc">QuickJS ئارقىلىق ئىشلەيدىغان خاس ئىزدەش مۇلازىمىتى. search(query, resultSize) ۋە ئىختىيارىي scrape(urls) فۇنكسىيەلىرىنى يېزىڭ. HTTP تەلەپ ئۈچۈن fetch(url, options?) نى ئىشلىتىڭ.</string>
+</resources>

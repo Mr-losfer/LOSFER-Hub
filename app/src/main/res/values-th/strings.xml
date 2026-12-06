@@ -464,7 +464,6 @@
   <string name="photo">รูปภาพ</string>
   <string name="pin_chat">ปักหมุดแชท</string>
   <string name="pinned_chats">แชทที่ปักหมุด</string>
-  <string name="placeholder_battery_level">ระดับแบตเตอรี่</string>
   <string name="placeholder_char">ชื่อผู้ช่วย</string>
   <string name="placeholder_current_date">วันที่</string>
   <string name="placeholder_device_info">ข้อมูลอุปกรณ์</string>
@@ -1936,6 +1935,7 @@
   <string name="setting_display_page_chat_scroll_mode_desc">ให้ข้อความของคุณอยู่ด้านบน หรือเลื่อนตามการตอบกลับ</string>
   <string name="setting_display_page_chat_scroll_mode_pin">ปักหมุดข้อความของฉัน</string>
   <string name="setting_display_page_chat_scroll_mode_follow">ติดตามการตอบกลับ</string>
+  <string name="placeholder_battery_level">ระดับแบตเตอรี่</string>
   <string name="losfer_author_label">ผู้พัฒนา</string>
   <string name="losfer_author_name">Mr-losfer</string>
   <string name="losfer_website_label">เว็บไซต์ LOSFER</string>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <string name="sketch_dialog_undo">يېنىۋېلىش</string>
+  <string name="sketch_dialog_redo">قايتا قىلىش</string>
+  <string name="sketch_dialog_clear">تازىلاش</string>
+  <string name="sketch_dialog_eraser">ئۆچۈرگۈچ</string>
+  <string name="sketch_dialog_discard_title">سىزمىنى تاشلىۋېتەمسىز؟</string>
+  <string name="sketch_dialog_discard_message">سىزغان رەسىمىڭىز يوقىتىلىدۇ.</string>
+  <string name="sketch_dialog_custom_color">خاس رەڭ</string>
+  <string name="sketch_dialog_paper">سىزما تاختىسى</string>
+  <string name="sketch_dialog_paper_auto">ئېكرانغا ماسلاشتۇرۇش</string>
+  <string name="sketch_dialog_choose_image">رەسىم تاللاش</string>
+  <string name="sketch_dialog_remove_image">رەسىمنى ئۆچۈرۈش</string>
+  <string name="sketch_dialog_image_load_failed">رەسىمنى يۈكلىيەلمىدى</string>
+  <string name="sketch_dialog_brush_pen">قەلەم</string>
+  <string name="sketch_dialog_brush_marker">ماركېر</string>
+  <string name="sketch_dialog_brush_highlighter">يورۇتۇش قەلىمى</string>
+  <string name="sketch_dialog_brush_dashed">ئۈزۈك سىزىق</string>
+  <string name="sketch_dialog_brush_calligraphy">خەتتاتلىق قەلىمى</string>
+  <string name="sketch_dialog_brush_flat">تەكشى قەلەم</string>
+  <string name="sketch_dialog_text">تېكىست</string>
+  <string name="sketch_dialog_select">تاللاش</string>
+  <string name="chart_mode_chart">دىئاگرامما</string>
+  <string name="chart_mode_table">جەدۋەل</string>
+  <string name="chart_series">قۇر</string>
+  <string name="chart_series_name">قۇر %1$d</string>
+  <string name="image_crop_rotate">ئايلاندۇرۇش</string>
+  <string name="image_crop_reset">ئەسلىگە قايتۇرۇش</string>
+  <string name="image_crop_free">ئەركىن</string>
+  <string name="image_crop_original">ئەسلى</string>
+  <string name="image_crop_load_failed">رەسىمنى يۈكلىيەلمىدى</string>
+  <string name="image_crop_failed">رەسىمنى كېسىپ بولالمىدى</string>
+</resources>

@@ -1990,4 +1990,11 @@
   <string name="setting_display_page_chat_scroll_mode_desc">خەتىڭىزنى ئۈستىدە تۇرغۇزۇڭ، ياكى جاۋاب بىلەن بىرگە دومىلاڭ</string>
   <string name="setting_display_page_chat_scroll_mode_pin">خېتىمنى ئۈستىگە ئېلىش</string>
   <string name="setting_display_page_chat_scroll_mode_follow">جاۋابقا ئەگىشىش</string>
+  <string name="setting_display_page_chain_of_thought_style_title">ئويلىنىش زەنجىرى ۋە قورال قەدەملىرىنىڭ كۆرۈنۈشى</string>
+  <string name="setting_display_page_chain_of_thought_style_card">كارتا</string>
+  <string name="setting_display_page_chain_of_thought_style_text">تېكىست</string>
+  <string name="chain_of_thought_summary_tools">ئىشلىتىلگەن قورال: %1$d</string>
+  <string name="chain_of_thought_summary_steps">قەدەم: %1$d</string>
+  <string name="setting_display_page_swipe_to_conversation_map_title">سولغا سىيرىپ سۆھبەت خەرىتىسىنى ئېچىش</string>
+  <string name="setting_display_page_swipe_to_conversation_map_desc">سۆھبەت بېتىدە سولغا سىيرىلسا سۆھبەت خەرىتىسى ئېچىلىدۇ. فورمۇلا ياكى كودنى دومىلاتقاندا خاتا ئېچىلىپ كېتىشتىن ساقلىنىش ئۈچۈن تاقىۋەتسىڭىزمۇ بولىدۇ</string>
 </resources>
